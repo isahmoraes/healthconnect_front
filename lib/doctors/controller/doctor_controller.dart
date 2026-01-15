@@ -62,6 +62,9 @@ class DoctorsController extends GetxController {
     }
   }
 
+
+  
+
   Future<void> updateDoctor(Doctor doctor) async {
     try {
       isLoading.value = true;
